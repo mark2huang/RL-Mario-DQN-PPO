@@ -15,7 +15,7 @@ def print_banner():
     print("=" * 70)
     print("🎮 强化学习马里奥游戏 🎮")
     print("=" * 70)
-    print("使用深度强化学习算法训练AI玩超级马里奥兄弟游戏")
+    print("使用深度强化学习算法来训练AI玩超级马里奥兄弟游戏")
     print("支持DQN和PPO两种算法")
     print("=" * 70)
 
